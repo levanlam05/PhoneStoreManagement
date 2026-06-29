@@ -1,0 +1,4129 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.web2:backend-java >------------------------
+[INFO] Building backend-java 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.4:run (default-cli) > test-compile @ backend-java >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend-java ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ backend-java ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ backend-java ---
+[INFO] skip non existing resourceDirectory D:\Phat Trien Ung Dung Web2\my-app\backend-java\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ backend-java ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.4.4:run (default-cli) < test-compile @ backend-java <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.4:run (default-cli) @ backend-java ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.4)
+
+2026-05-06T03:11:56.447+07:00  INFO 16892 --- [           main] c.web2.backend.BackendJavaApplication    : Starting BackendJavaApplication using Java 21.0.10 with PID 16892 (D:\Phat Trien Ung Dung Web2\my-app\backend-java\target\classes started by ADMIN in D:\Phat Trien Ung Dung Web2\my-app\backend-java)
+2026-05-06T03:11:56.449+07:00  INFO 16892 --- [           main] c.web2.backend.BackendJavaApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-05-06T03:11:57.707+07:00  INFO 16892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-06T03:11:57.852+07:00  INFO 16892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 131 ms. Found 8 JPA repository interfaces.
+2026-05-06T03:11:59.036+07:00  INFO 16892 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-05-06T03:11:59.053+07:00  INFO 16892 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-06T03:11:59.053+07:00  INFO 16892 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-05-06T03:11:59.154+07:00  INFO 16892 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-06T03:11:59.166+07:00  INFO 16892 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2622 ms
+2026-05-06T03:11:59.599+07:00  INFO 16892 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-06T03:11:59.742+07:00  INFO 16892 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-05-06T03:11:59.803+07:00  INFO 16892 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-06T03:12:00.289+07:00  INFO 16892 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-06T03:12:00.337+07:00  INFO 16892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-06T03:12:00.603+07:00  INFO 16892 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@33187485
+2026-05-06T03:12:00.603+07:00  INFO 16892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-06T03:12:00.753+07:00  INFO 16892 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.45
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-06T03:12:03.207+07:00  INFO 16892 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    alter table products 
+       add column flash_sale_enabled bit not null
+Hibernate: 
+    alter table products 
+       add column flash_sale_end_at datetime(6)
+Hibernate: 
+    alter table products 
+       add column flash_sale_percent integer
+Hibernate: 
+    alter table products 
+       add column flash_sale_price bigint
+Hibernate: 
+    alter table products 
+       add column flash_sale_start_at datetime(6)
+2026-05-06T03:12:03.637+07:00  INFO 16892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-06T03:12:05.686+07:00  INFO 16892 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-05-06T03:12:05.702+07:00  INFO 16892 --- [           main] c.web2.backend.BackendJavaApplication    : Started BackendJavaApplication in 10.47 seconds (process running for 11.219)
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        roles re1_0 
+    left join
+        role_has_permissions p1_0 
+            on re1_0.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        re1_0.id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        roles re1_0 
+    left join
+        role_has_permissions p1_0 
+            on re1_0.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        re1_0.id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        roles re1_0 
+    left join
+        role_has_permissions p1_0 
+            on re1_0.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        re1_0.id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        roles re1_0 
+    left join
+        role_has_permissions p1_0 
+            on re1_0.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        re1_0.id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        pe1_0.id,
+        pe1_0.code,
+        pe1_0.description 
+    from
+        permissions pe1_0 
+    where
+        pe1_0.code=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        roles re1_0 
+    left join
+        role_has_permissions p1_0 
+            on re1_0.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        re1_0.id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    where
+        upper(ua1_0.username)=upper(?)
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    where
+        upper(ua1_0.username)=upper(?)
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    where
+        upper(ua1_0.username)=upper(?)
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    where
+        upper(ua1_0.username)=upper(?)
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    where
+        upper(ua1_0.username)=upper(?)
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    where
+        upper(ua1_0.username)=upper(?)
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        re1_0.id,
+        re1_0.code,
+        re1_0.description 
+    from
+        roles re1_0 
+    where
+        re1_0.code=?
+Hibernate: 
+    select
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        role_has_permissions p1_0 
+    join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        p1_0.role_id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        count(*) 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        count(*) 
+    from
+        employees e1_0
+Hibernate: 
+    select
+        count(*) 
+    from
+        orders oe1_0
+2026-05-06T03:12:31.361+07:00  INFO 16892 --- [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-06T03:12:31.363+07:00  INFO 16892 --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-06T03:12:31.363+07:00  INFO 16892 --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    where
+        upper(ua1_0.username)=upper(?) 
+        or upper(ua1_0.email)=upper(?)
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    update
+        products 
+    set
+        brand=?,
+        category=?,
+        created_at=?,
+        description=?,
+        flash_sale_enabled=?,
+        flash_sale_end_at=?,
+        flash_sale_percent=?,
+        flash_sale_price=?,
+        flash_sale_start_at=?,
+        image_url=?,
+        name=?,
+        price=?,
+        stock=?,
+        updated_at=? 
+    where
+        id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        e1_0.id,
+        e1_0.avatar,
+        e1_0.created_at,
+        e1_0.department,
+        e1_0.name,
+        e1_0.resume,
+        e1_0.role,
+        e1_0.status,
+        e1_0.updated_at 
+    from
+        employees e1_0
+Hibernate: 
+    select
+        rh1_0.employee_id,
+        rh1_0.id,
+        rh1_0.updated_at,
+        rh1_0.value 
+    from
+        employee_resume_history rh1_0 
+    where
+        rh1_0.employee_id=? 
+    order by
+        rh1_0.updated_at desc
+Hibernate: 
+    select
+        rh1_0.employee_id,
+        rh1_0.id,
+        rh1_0.updated_at,
+        rh1_0.value 
+    from
+        employee_resume_history rh1_0 
+    where
+        rh1_0.employee_id=? 
+    order by
+        rh1_0.updated_at desc
+Hibernate: 
+    select
+        rh1_0.employee_id,
+        rh1_0.id,
+        rh1_0.updated_at,
+        rh1_0.value 
+    from
+        employee_resume_history rh1_0 
+    where
+        rh1_0.employee_id=? 
+    order by
+        rh1_0.updated_at desc
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    where
+        r1_1.code=?
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.customer_name,
+        oe1_0.customer_phone,
+        oe1_0.delivery_date,
+        oe1_0.notes,
+        oe1_0.order_date,
+        oe1_0.status,
+        oe1_0.total_amount,
+        oe1_0.updated_at,
+        oe1_0.user_id 
+    from
+        orders oe1_0
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.customer_name,
+        oe1_0.customer_phone,
+        oe1_0.delivery_date,
+        oe1_0.notes,
+        oe1_0.order_date,
+        oe1_0.status,
+        oe1_0.total_amount,
+        oe1_0.updated_at,
+        oe1_0.user_id 
+    from
+        orders oe1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    update
+        products 
+    set
+        brand=?,
+        category=?,
+        created_at=?,
+        description=?,
+        flash_sale_enabled=?,
+        flash_sale_end_at=?,
+        flash_sale_percent=?,
+        flash_sale_price=?,
+        flash_sale_start_at=?,
+        image_url=?,
+        name=?,
+        price=?,
+        stock=?,
+        updated_at=? 
+    where
+        id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        e1_0.id,
+        e1_0.avatar,
+        e1_0.created_at,
+        e1_0.department,
+        e1_0.name,
+        e1_0.resume,
+        e1_0.role,
+        e1_0.status,
+        e1_0.updated_at 
+    from
+        employees e1_0
+Hibernate: 
+    select
+        rh1_0.employee_id,
+        rh1_0.id,
+        rh1_0.updated_at,
+        rh1_0.value 
+    from
+        employee_resume_history rh1_0 
+    where
+        rh1_0.employee_id=? 
+    order by
+        rh1_0.updated_at desc
+Hibernate: 
+    select
+        rh1_0.employee_id,
+        rh1_0.id,
+        rh1_0.updated_at,
+        rh1_0.value 
+    from
+        employee_resume_history rh1_0 
+    where
+        rh1_0.employee_id=? 
+    order by
+        rh1_0.updated_at desc
+Hibernate: 
+    select
+        rh1_0.employee_id,
+        rh1_0.id,
+        rh1_0.updated_at,
+        rh1_0.value 
+    from
+        employee_resume_history rh1_0 
+    where
+        rh1_0.employee_id=? 
+    order by
+        rh1_0.updated_at desc
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    where
+        r1_1.code=?
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.customer_name,
+        oe1_0.customer_phone,
+        oe1_0.delivery_date,
+        oe1_0.notes,
+        oe1_0.order_date,
+        oe1_0.status,
+        oe1_0.total_amount,
+        oe1_0.updated_at,
+        oe1_0.user_id 
+    from
+        orders oe1_0
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.customer_name,
+        oe1_0.customer_phone,
+        oe1_0.delivery_date,
+        oe1_0.notes,
+        oe1_0.order_date,
+        oe1_0.status,
+        oe1_0.total_amount,
+        oe1_0.updated_at,
+        oe1_0.user_id 
+    from
+        orders oe1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0 
+    left join
+        user_has_roles r1_0 
+            on ua1_0.id=r1_0.user_id 
+    left join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        ua1_0.id=?
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.customer_name,
+        oe1_0.customer_phone,
+        oe1_0.delivery_date,
+        oe1_0.notes,
+        oe1_0.order_date,
+        oe1_0.status,
+        oe1_0.total_amount,
+        oe1_0.updated_at,
+        oe1_0.user_id 
+    from
+        orders oe1_0
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=? 
+    order by
+        i1_0.id
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        ua1_0.id,
+        ua1_0.address,
+        ua1_0.created_at,
+        ua1_0.email,
+        ua1_0.loyalty_points,
+        ua1_0.name,
+        ua1_0.password_hash,
+        ua1_0.phone,
+        ua1_0.status,
+        ua1_0.updated_at,
+        ua1_0.username 
+    from
+        users ua1_0
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.code,
+        r1_1.description,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.code,
+        p1_1.description 
+    from
+        user_has_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        role_has_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.brand,
+        p1_0.category,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.flash_sale_enabled,
+        p1_0.flash_sale_end_at,
+        p1_0.flash_sale_percent,
+        p1_0.flash_sale_price,
+        p1_0.flash_sale_start_at,
+        p1_0.image_url,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0

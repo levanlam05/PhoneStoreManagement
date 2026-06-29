@@ -1,0 +1,22 @@
+{
+  "revenue": [
+    { "date": "2026-01-01", "amount": 520000000 },
+    { "date": "2026-02-01", "amount": 610000000 },
+    { "date": "2026-03-01", "amount": 580000000 },
+    { "date": "2026-04-01", "amount": 730000000 },
+    { "date": "2026-05-01", "amount": 690000000 },
+    { "date": "2026-06-01", "amount": 810000000 },
+    { "date": "2026-07-01", "amount": 770000000 }
+  ],
+  "inventory": [
+    { "brand": "Apple", "stock": 35, "value": 1032500000 },
+    { "brand": "Samsung", "stock": 22, "value": 703780000 },
+    { "brand": "Xiaomi", "stock": 18, "value": 406200000 }
+  ],
+  "users": {
+    "total": 458,
+    "active": 412,
+    "pending": 27,
+    "staff": 19
+  }
+}

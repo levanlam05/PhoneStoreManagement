@@ -1,70 +1,237 @@
-# Getting Started with Create React App
+﻿# Hệ thống quản lý cửa hàng điện thoại
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 1. Giới thiệu đề tài
 
-## Available Scripts
+Website quản lý cửa hàng điện thoại được xây dựng theo mô hình tách frontend và backend. Hệ thống hỗ trợ khách hàng mua điện thoại trực tuyến, đồng thời cung cấp khu quản trị để nhân viên cửa hàng quản lý sản phẩm, đơn hàng, khách hàng, nhân sự, tài khoản và báo cáo.
 
-In the project directory, you can run:
+## 2. Công nghệ sử dụng
 
-### `npm start`
+- Frontend: React, React Router, React Hot Toast, Chart.js
+- Backend: Java 17, Spring Boot, Spring Security, Spring Data JPA
+- Database: MySQL
+- Bảo mật: JWT, phân quyền theo vai trò, AES
+- Chatbot: Google Gemini thông qua LangChain4j
+- Thanh toán: chuyển khoản ngân hàng, tạo mã VietQR
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 3. Chức năng chính
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Khách hàng
 
-### `npm test`
+- Xem danh sách sản phẩm điện thoại
+- Tìm kiếm, lọc và xem thông tin sản phẩm
+- Xem sản phẩm đang flash sale
+- Thêm sản phẩm vào giỏ hàng
+- Đặt hàng và xem thông tin thanh toán chuyển khoản
+- Theo dõi lịch sử đơn hàng
+- Hủy đơn hàng khi đơn còn ở trạng thái chờ xử lý
+- Cập nhật hồ sơ cá nhân và đổi mật khẩu
+- Sử dụng chatbot để hỏi gợi ý mua điện thoại theo giá, hãng, tồn kho và khuyến mãi
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Quản trị
 
-### `npm run build`
+- Đăng nhập khu quản trị theo tài khoản được phân quyền
+- Xem dashboard tổng quan
+- Quản lý sản phẩm
+- Thiết lập flash sale cho sản phẩm
+- Quản lý đơn hàng
+- Quản lý khách hàng
+- Quản lý nhân viên
+- Quản lý tài khoản người dùng và vai trò
+- Xem thống kê tồn kho
+- Xem báo cáo bán hàng và tài chính
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 4. Phân quyền tài khoản
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Hệ thống có các vai trò chính:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+| Vai trò   | Mô tả                  |
+| --------- | ---------------------- |
+| ADMIN     | Quản trị viên hệ thống |
+| MANAGER   | Quản lý cửa hàng       |
+| SALES     | Nhân viên bán hàng     |
+| INVENTORY | Nhân viên kho          |
+| CUSTOMER  | Khách hàng             |
 
-### `npm run eject`
+Tài khoản mẫu:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+| Username    | Password | Vai trò   |
+| ----------- | -------- | --------- |
+| `admin`     | `123456` | ADMIN     |
+| `manager`   | `123456` | MANAGER   |
+| `sales`     | `123456` | SALES     |
+| `inventory` | `123456` | INVENTORY |
+| `customer`  | `123456` | CUSTOMER  |
+| `customer2` | `123456` | CUSTOMER  |
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 5. Cấu trúc thư mục
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```text
+my-app/
+|-- public/
+|-- src/                         # Frontend React
+|   |-- components/              # Component dùng chung
+|   |-- contexts/                # Auth, cart, dữ liệu dùng chung
+|   |-- layouts/                 # Layout khách hàng và quản trị
+|   |-- pages/                   # Các trang chính
+|   |-- services/                # Gọi API backend
+|   |-- utils/                   # Hàm tiện ích
+|-- backend-java/                # Backend Spring Boot
+|   |-- src/main/java/
+|   |-- src/main/resources/
+|   |-- pom.xml
+|-- package.json
+|-- README.md
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 6. Cấu hình cơ sở dữ liệu
 
-## Learn More
+Backend dùng MySQL với cấu hình mặc định trong:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+`backend-java/src/main/resources/application.properties`
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```properties
+server.port=8081
 
-### Code Splitting
+spring.datasource.url=jdbc:mysql://localhost:3306/web2_management?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Bangkok
+spring.datasource.username=root
+spring.datasource.password=123456
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+spring.jpa.hibernate.ddl-auto=update
+```
 
-### Analyzing the Bundle Size
+Nếu MySQL trên máy dùng mật khẩu khác, sửa lại:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```properties
+spring.datasource.username=root
+spring.datasource.password=mat_khau_mysql
+```
 
-### Making a Progressive Web App
+Database mặc định: `web2_management`.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 7. Cấu hình chatbot
 
-### Advanced Configuration
+Chatbot dùng Gemini API. Nếu chưa cấu hình API key, hệ thống vẫn trả lời bằng logic dự phòng dựa trên dữ liệu sản phẩm trong database.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Cấu hình trong backend:
 
-### Deployment
+```properties
+app.gemini.api-key=${GEMINI_API_KEY:}
+app.gemini.model-name=${GEMINI_MODEL_NAME:gemini-2.5-flash}
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Set API key trước khi chạy backend:
 
-### `npm run build` fails to minify
+```powershell
+$env:GEMINI_API_KEY="your-gemini-api-key"
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 8. Cách chạy dự án
+
+Yêu cầu cài sẵn:
+
+- Node.js và npm
+- JDK 17 trở lên
+- Maven
+- MySQL Server
+
+### Chạy backend
+
+```powershell
+cd "D:\Phat Trien Ung Dung Web2\my-app\backend-java"
+mvn spring-boot:run
+```
+
+Hoặc chạy bằng npm script:
+
+```powershell
+cd "D:\Phat Trien Ung Dung Web2\my-app"
+npm run server:java
+```
+
+Backend chạy tại:
+
+- `http://localhost:8081`
+
+### Chạy frontend
+
+```powershell
+cd "D:\Phat Trien Ung Dung Web2\my-app"
+npm install
+npm start
+```
+
+Frontend chạy tại:
+
+- `http://localhost:3000`
+
+## 9. Các đường dẫn chính
+
+### Khách hàng
+
+- `/store`: trang cửa hàng
+- `/cart`: giỏ hàng
+- `/profile`: hồ sơ cá nhân
+- `/my-orders`: đơn hàng của tôi
+
+### Quản trị
+
+- `/admin/dashboard`: tổng quan
+- `/admin/statistics`: thống kê
+- `/admin/employees`: nhân viên
+- `/admin/users`: người dùng
+- `/admin/customers`: khách hàng
+- `/admin/products`: sản phẩm
+- `/admin/orders`: đơn hàng
+- `/admin/reports`: báo cáo
+
+## 10. Kiểm tra nhanh
+
+Sau khi chạy backend và frontend:
+
+1. Mở `http://localhost:3000/store`
+2. Đăng nhập bằng `admin / 123456` để kiểm tra khu quản trị
+3. Đăng nhập bằng `customer / 123456` để kiểm tra luồng mua hàng
+4. Thử thêm sản phẩm vào giỏ hàng và tạo đơn hàng
+5. Thử tạo flash sale trong trang quản lý sản phẩm
+6. Thử hỏi chatbot:
+
+```text
+Máy nào rẻ nhất?
+Máy nào đang khuyến mãi?
+Tầm 15 triệu nên mua máy nào?
+```
+
+## 11. Lỗi thường gặp
+
+### Không kết nối được backend
+
+- Kiểm tra backend đã chạy ở cổng `8081`
+- Kiểm tra API `http://localhost:8081/api/store/products`
+- Kiểm tra frontend đang trỏ tới `http://localhost:8081/api`
+
+### Backend không kết nối được MySQL
+
+- Kiểm tra MySQL Server đã bật
+- Kiểm tra username/password trong `application.properties`
+- Kiểm tra database `web2_management`
+
+### Chatbot không gọi Gemini
+
+- Kiểm tra biến môi trường `GEMINI_API_KEY`
+- Khởi động lại backend sau khi set API key
+
+## 12. Lệnh build
+
+Build frontend:
+
+```powershell
+cd "D:\Phat Trien Ung Dung Web2\my-app"
+npm run build
+```
+
+Compile backend:
+
+```powershell
+cd "D:\Phat Trien Ung Dung Web2\my-app\backend-java"
+mvn -DskipTests compile
+```
